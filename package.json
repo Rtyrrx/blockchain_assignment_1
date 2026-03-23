@@ -1,0 +1,31 @@
+{
+  "name": "assignment1",
+  "version": "1.0.0",
+  "description": "Advanced Solidity Patterns & Security Fundamentals",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:gas": "REPORT_GAS=true hardhat test",
+    "test:task1": "hardhat test test/Task1Factory.test.js",
+    "test:task2": "hardhat test test/Task2Proxy.test.js",
+    "test:task3": "hardhat test test/Task3Gas.test.js",
+    "test:task4": "hardhat test test/Task4Assembly.test.js",
+    "test:task5a": "hardhat test test/Task5Reentrancy.test.js",
+    "test:task5b": "hardhat test test/Task5AccessControl.test.js",
+    "deploy:task1": "hardhat run scripts/task1-deploy.js",
+    "deploy:task2": "hardhat run scripts/task2-deploy.js"
+  },
+  "keywords": ["solidity", "ethereum", "hardhat", "blockchain"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^5.0.0",
+    "@openzeppelin/contracts-upgradeable": "^5.0.0",
+    "@openzeppelin/hardhat-upgrades": "^3.0.0",
+    "hardhat": "^2.22.0",
+    "hardhat-gas-reporter": "^1.0.9"
+  }
+}
